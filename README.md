@@ -1,4 +1,4 @@
-# Honeypot
+# HoneyPy
 
 A lightweight honeypot written in Python with two modes:
 
