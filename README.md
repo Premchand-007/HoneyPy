@@ -10,7 +10,7 @@ A lightweight honeypot written in Python with two modes:
 ## Setup
 
 ```bash
-git clone https://github.com/Premchand-007/Honeypot.git
+git clone https://github.com/Premchand-007/HoneyPy.git
 cd honeypy
 pip install -r requirements.txt
 ssh-keygen -t rsa -b 2048 -m PEM -f server.key -N ""
