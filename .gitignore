@@ -1,0 +1,7 @@
+server.key
+server.key.pub
+*.log
+*.log.*
+__pycache__/
+.venv/
+.vscode/
