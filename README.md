@@ -49,7 +49,7 @@ Logs hold captured credentials and IP addresses, so they are git-ignored.
 ## Project structure
 
 ```
-honeypy/
+HoneyPy/
 ├── honeypy.py
 ├── ssh_honeypot.py
 ├── web_honeypot.py
